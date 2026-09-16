@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InstaPrep — Support</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>InstaPrep</h1>
+  <p class="lede">Prep a whole album for Instagram in one tap. Support and contact.</p>
+  <nav><a href="index.html">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+</header>
+
+<p>Email <a href="mailto:developer@grifter.org">developer@grifter.org</a> with bugs,
+questions or requests. If a photo came out wrong, say which recipe it was given and
+what you expected — the recipe name is on the badge in the compare view.</p>
+
+<h2>How it works</h2>
+
+<div class="card">
+<h3>The short version</h3>
+<p>Pick an album, or hand-pick a set of photos. InstaPrep looks at each photo on your
+device — what the camera recorded, what it can see in the frame, and the colours
+themselves — and chooses the right colour-grade recipe for it. The results are saved
+into a <em>new</em> album so you can review them and post the ones you like.</p>
+<p>Your originals are never changed.</p>
+</div>
+
+<div class="card">
+<h3>The recipes</h3>
+<p>Eleven, chosen per photo. You can override the choice on any individual photo.</p>
+<ul class="recipes">
+  <li>Punchy</li><li>Portrait</li><li>Night</li><li>Night Pop</li><li>Poppy</li>
+  <li>Flame</li><li>Golden Hour</li><li>Blue Hour</li><li>Food</li><li>Water</li>
+  <li>Ol' Reliable</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Where do the prepped photos go?</h3>
+<p>Into a new album named after the source — <code>InstaPrep – Iceland</code> for an
+album called Iceland. A hand-picked run is named by date instead, like
+<code>InstaPrep – 09-14-2026 – 01</code>, numbering upward if you do several in a day.</p>
+<p>Each file is saved as <code>&lt;original name&gt;-InstaPrep.jpg</code>, and keeps the
+original capture date so the new album sorts in the order you shot it.</p>
+</div>
+
+<h2>Common questions</h2>
+
+<div class="card">
+<h3>Does this change or delete my original photos?</h3>
+<p>No. InstaPrep only ever creates new files. It does not edit, move, replace or delete
+anything in your library, and it does not use the Photos "revert to original" mechanism
+— your originals are untouched and stay exactly where they were.</p>
+<p>If you do not like a result, delete the InstaPrep album. Nothing else is affected.</p>
+</div>
+
+<div class="card">
+<h3>A photo got the wrong look</h3>
+<p>Open the compare view for that photo. You can see the original against the prepped
+version and pick a different recipe for it. The routing is automatic but it is a
+judgement, not a certainty — scenes that sit between two recipes (a portrait at sunset,
+food in dim light) are the ones most worth checking.</p>
+</div>
+
+<div class="card">
+<h3>Some photos said "still in iCloud — couldn't download"</h3>
+<p>That photo is not stored on the device — only a small preview is, with the full-size
+original in iCloud. InstaPrep asks Photos to fetch it, which needs a working connection
+and enough free space. Connect to Wi-Fi and try again, or open the photo in the Photos
+app first to force a download.</p>
+<p>Failures are always listed per photo rather than passed over silently, so the count
+in the summary tells you exactly how many need another go.</p>
+</div>
+
+<div class="card">
+<h3>What happens to videos in the album?</h3>
+<p>They are copied into the new album unedited, so the output album is a complete
+counterpart to the source. The recipes apply to photos only.</p>
+</div>
+
+<div class="card">
+<h3>Should I turn on the Instagram export option?</h3>
+<p>It is off by default, which gives you full-resolution files. Turn it on and InstaPrep
+resizes the finished photo to 1080 pixels wide — the width Instagram serves — and applies
+a light sharpen afterwards to compensate for the downscale. It never enlarges a photo
+that is already smaller.</p>
+<p>Use it if you want to control the resize yourself rather than let Instagram do it.
+Leave it off if you also want the full-size file for anything else.</p>
+</div>
+
+<div class="card">
+<h3>Does InstaPrep post to Instagram for me?</h3>
+<p>No. It has no connection to Instagram or any other service, and no account of any
+kind. It prepares files in your photo library; sharing them is up to you.</p>
+</div>
+
+<div class="card">
+<h3>It asked for access to my photos</h3>
+<p>It needs to read the albums you point it at, and to add the prepped copies to a new
+album. Both are managed in <code>Settings › InstaPrep › Photos</code>. Without read
+access there is nothing to prep; without add access there is nowhere to put the results.</p>
+</div>
+
+<footer>
+  <p>InstaPrep · <a href="privacy.html">Privacy Policy</a> ·
+  <a href="mailto:developer@grifter.org">developer@grifter.org</a></p>
+</footer>
+</div>
+</body>
+</html>
